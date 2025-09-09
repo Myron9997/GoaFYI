@@ -9,3 +9,4 @@ CREATE POLICY "Users can view their own profile" ON public.users
 SELECT auth.uid() as current_user_id;
 
 
+

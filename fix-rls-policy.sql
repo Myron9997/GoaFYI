@@ -14,3 +14,4 @@ CREATE POLICY "Allow email existence check" ON public.users
 ALTER TABLE public.users ENABLE ROW LEVEL SECURITY;
 
 
+
